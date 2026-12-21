@@ -1,0 +1,13 @@
+body {
+  min-height: 2000px;
+}
+.jumbotron {
+  padding-top: 5rem;
+  backround-color: rgb(180, 209, 236);
+}
+#Projects {
+  background-color: rgb(199, 221, 241);
+}
+section {
+  padding-top: 5rem;
+}
